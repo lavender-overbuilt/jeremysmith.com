@@ -1,6 +1,6 @@
 /* Colours echo the original Google Sites version of jeremysmith.com. */
 :root {
-  --backdrop: #1d5652;
+  --backdrop: #f1f0ea;
   --band: #7a9455;
   --title: #3d5a1e;
   --link: #1d5652;
@@ -24,10 +24,11 @@ body {
   max-width: 1040px;
   margin: 1.5rem auto;
   background: var(--page);
-  border: 3px solid #0f2f2d;
-  box-shadow: 0 0 0 1px #fff inset;
+  border: 1px solid var(--rule);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
 }
 
+.band { height: 90px; background: var(--band); margin: 3px; }
 
 a { color: var(--link); }
 a:hover { color: var(--title); }
@@ -117,6 +118,7 @@ a:hover { color: var(--title); }
 
 @media (max-width: 720px) {
   .page { margin: 0; border: 0; }
+  .band { height: 48px; margin: 0; }
   .columns { grid-template-columns: 1fr; }
   .sidebar { order: 2; }
   .main { padding: 1.25rem; }
