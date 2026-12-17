@@ -70,6 +70,10 @@ a:hover { color: var(--title); }
 .sidebar p { margin: 0 0 1.5rem; }
 .callout p { font-weight: bold; }
 
+.family { margin: 0 0 0.75rem; }
+.family img { display: block; margin: 0 auto; max-width: 100%; height: auto; border: 1px solid var(--rule); }
+.family figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; }
+
 .main { padding: 1.5rem 2rem 2rem; }
 .main h2 { font: bold 1.5rem/1.3 "Trebuchet MS", "Segoe UI", sans-serif; color: var(--title); margin: 0 0 0.75rem; }
 .main h3 { font-size: 1rem; margin: 1.5rem 0 0.5rem; }
