@@ -80,8 +80,10 @@ a:hover { color: var(--title); }
 
 .updates { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 .updates .latest { font-weight: bold; font-size: 1.1rem; }
-.updates ul { padding-left: 1.2rem; }
-.updates li { margin-bottom: 0.4rem; }
+.updates ul { list-style: none; margin: 0.75rem 0 0; padding: 0; }
+.updates li { margin-bottom: 0.75rem; }
+.updates li, .updates .latest { position: relative; display: flex; align-items: center; min-height: 44px; padding-left: 56px; }
+.updates .thumb { position: absolute; left: 0; top: 0; width: 44px; height: 44px; object-fit: cover; object-position: top; border: 1px solid var(--rule); }
 
 .portal { max-width: 760px; margin: 0 auto; }
 .kicker { color: var(--muted); margin: 0 0 0.25rem; }
